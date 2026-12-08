@@ -1,21 +1,14 @@
+# Parsa Khazaeepoul
 
+Founder in Seattle. I build open-source developer tools and healthcare software.
 
-<!--
-**parsakhaz/parsakhaz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- **[Pane](https://runpane.com)**: the open-source agent manager. Run Claude, Codex and other coding agents in parallel git worktrees. AGPL, 150k+ downloads. Code: [greenfield-inc/Pane](https://github.com/greenfield-inc/Pane). I co-founded [Greenfield](https://greenfield.to), which makes it.
+- **[BloomText](https://bloomtext.com)**: secure, HIPAA-compliant texting for healthcare. 23K users and 30M+ messages sent. I am co-founder and CGO.
 
-Here are some ideas to get you started:
+Before this: Head of BD & GTM at AI2 Incubator, technical staff at Moondream, first hire at FASHN. University of Washington, Informatics.
 
-- 🔭 I'm currently working on ...
-- 🌱 I'm currently learning ...
-- 👯 I'm looking to collaborate on ...
-- 🤔 I'm looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+4x hackathon winner, including 1st place at the OpenAI Codex hackathon (2026) and the YC Voice Agents track (2025). Seattle Inno Under 25 (2024). I co-host the [Low Hanging Fruit](https://greenfield.to/low-hanging-fruit) podcast.
 
-<!-- ![Parsa's GitHub stats](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=parsakhaz&show_icons=true&bg_color=23339631&count_private=true&include_all_commits=true&hide=stars,issues&hide_border=true) -->
+## Reach me
 
-tinkerer and builder of open source 
-
+[kparsa.com](https://kparsa.com) · [LinkedIn](https://www.linkedin.com/in/parsas) · [X](https://x.com/parsakhaz)
